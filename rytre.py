@@ -8,3 +8,4 @@ print(summary)
             log_file.write(entry + "\n")
 
 if __name__ == "__main__":
+dfggh
